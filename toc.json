@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Getting Started",
+    "items": [
+      { "title": "Introduction", "path": "introduction.md" }
+    ]
+  },
+  {
+    "title": "Guides",
+    "items": [
+      { "title": "Core Concepts", "path": "core-concepts.md" },
+      { "title": "API Keys", "path": "api-keys.md" },
+      { "title": "Limits", "path": "limits.md" }
+    ]
+  },
+  {
+    "title": "API Documentation",
+    "items": [
+      { "title": "API Keys", "path": "doc-api-keys.md" },
+      { "title": "KV and Cache", "path": "doc-vs-and-cache.md" },
+      { "title": "Client", "path": "doc-client.md" },
+      { "title": "Events", "path": "doc-events.md" }
+    ]
+  }
+] 
